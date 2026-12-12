@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Student Database 2026–27</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta name="theme-color" content="#12203b" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Students" />
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-badge">S</div>
+        <div class="brand-text">
+          <b>Student Database</b>
+          <span id="sch">Govt. U.G. High School, Malda</span>
+        </div>
+      </div>
+
+      <nav id="nav" aria-label="Primary"></nav>
+
+      <div class="sidebar-footer">
+        <div class="db-pill" id="dbPill" title="Connected to local SQLite database">
+          <span class="dot"></span>
+          <span id="dbStatusText">SQLite Connected</span>
+        </div>
+        <button type="button" class="install-btn" id="inst">Install<span> app</span></button>
+        <button type="button" class="side-btn" id="themeBtn" title="Switch light or dark theme">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+          <span>Switch theme</span>
+        </button>
+      </div>
+    </aside>
+
+    <div class="main-wrap">
+      <header class="mobile-bar">
+        <button type="button" class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+        <div class="mobile-title">
+          <b>Student Database</b>
+          <span id="schMobile">Govt. U.G. High School, Malda</span>
+        </div>
+        <button type="button" class="install-btn compact" id="instMobile">Install</button>
+        <button type="button" class="side-btn compact" id="themeBtnMobile">Theme</button>
+      </header>
+
+      <main id="main">
+        <div class="loading-state">Loading student database…</div>
+      </main>
+    </div>
+  </div>
+
+  <div id="modal" class="modal" hidden></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <div id="pa"></div>
+  <style id="pg"></style>
+
+  <script src="seed-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
